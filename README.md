@@ -18,7 +18,7 @@ An Excel workbook analysing 1,000 bike buyers, with pivot tables, slicers and a 
 - Dashboard filters by marital status, region and education, with charts for average income per purchase, customer age bracket and customer commute distance
 - Workbook: `excel/bike-sales-dashboard.xlsx`
 
-![Bike Sales Dashboard](excel/dashboard.png)
+![Bike Sales Dashboard](excel/bike-dashboard-final.png)
 
 ## Skills
 Microsoft Excel · SQL (MySQL) · Tableau · Power BI (learning) · Data Cleaning · Data Visualization
